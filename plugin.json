@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "codex-worker",
+  "displayName": "Codex Worker",
+  "version": "1.2.0",
+  "description": "Antigravity 只做决策和验收，执行工作通过 MCP 交给 Codex；Codex 额度用完时由 Antigravity 接手。内置时序预测模型的实验准则。",
+  "suggestedPrompts": [
+    "把这个需求拆成任务卡，派发给 Codex 执行",
+    "验收 Codex 刚返回的改动",
+    "Codex 额度用完了，切换到你自己执行"
+  ]
+}
